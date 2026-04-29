@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/router.ts","./src/services/photodata.ts","./src/app.vue","./src/components/appheader.vue","./src/components/createphoto.vue","./src/components/mainlayout.vue","./src/components/photocard.vue","./src/components/photodetails.vue","./src/components/photoedit.vue","./src/components/photogallery.vue"],"version":"5.9.3"}
